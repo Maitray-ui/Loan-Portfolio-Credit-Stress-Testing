@@ -1,6 +1,6 @@
 # Credit Portfolio Risk & Expected Loss Modeling
 
-End-to-end credit risk analysis and stress-testing model built on **255,347 loan records** (**₹32.58B** total Exposure at Default), combining an **AWS S3** 3-tier data layout, **Excel Power Query** ETL, statistical hypothesis testing, and dynamic financial scenario modeling.
+End-to-end credit risk analysis and stress-testing model built on **255,347 loan records** (**$32.58B** total Exposure at Default), combining an **AWS S3** 3-tier data layout, **Excel Power Query** ETL, statistical hypothesis testing, and dynamic financial scenario modeling.
 
 ---
 
@@ -21,14 +21,14 @@ End-to-end credit risk analysis and stress-testing model built on **255,347 loan
 
 ## Key Analytical Findings
 
-- **Loss Concentration:** **Subprime (`<550`)** borrowers represent **58.19%** (**₹1.21B**) of total baseline expected losses, with default rates peaking at **18.37%** in the `Subprime + High Rate (>18%)` segment.
+- **Loss Concentration:** **Subprime (`<550`)** borrowers represent **58.19%** (**$1.21B**) of total baseline expected losses, with default rates peaking at **18.37%** in the `Subprime + High Rate (>18%)` segment.
 - **Scenario Stress-Testing Results:**
 
 | Scenario | PD Multiplier | LGD Multiplier | Total EAD | Expected Loss | EL % of EAD | Loss Increase vs. Base |
 | :--- | :---: | :---: | ---: | ---: | :---: | ---: |
-| **Base Case** | 1.00x | 1.00x | ₹32,57,68,80,572 | ₹2,08,28,90,552 | 6.39% | — |
-| **Moderate Stress** | 1.25x | 1.10x | ₹32,57,68,80,572 | ₹2,86,39,74,509 | 8.79% | +₹78,10,83,957 (+37.5%) |
-| **Severe Recession** | 1.50x | 1.20x | ₹32,57,68,80,572 | ₹3,74,92,02,994 | 11.51% | +₹1,66,63,12,442 (+80.0%) |
+| **Base Case** | 1.00x | 1.00x | $32,576,880,572 | $2,082,890,552 | 6.39% | — |
+| **Moderate Stress** | 1.25x | 1.10x | $32,576,880,572 | $2,863,974,509 | 8.79% | +$781,083,957 (+37.5%) |
+| **Severe Recession** | 1.50x | 1.20x | $32,576,880,572 | $3,749,202,994 | 11.51% | +$1,666,312,442 (+80.0%) |
 
 ---
 
@@ -38,4 +38,3 @@ End-to-end credit risk analysis and stress-testing model built on **255,347 loan
 
 
 ## AWS S3 3-Tier Data Architecture <img width="1280" height="832" alt="S3_architecture" src="https://github.com/user-attachments/assets/30f00ecc-a811-428e-95a1-24c2d319b580" />
-
